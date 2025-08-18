@@ -1,0 +1,3 @@
+device,epochs,mean_epoch_time_s,total_time_s,final_loss,tf_version,platform
+CPU,10,3.676249551773071,36.76249551773071,0.67420494556427,2.19.0,Linux-6.1.123+-x86_64-with-glibc2.35
+GPU,10,2.4417526721954346,24.417526721954346,0.7320902943611145,2.19.0,Linux-6.1.123+-x86_64-with-glibc2.35
